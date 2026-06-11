@@ -1,0 +1,63 @@
+23:36:06 [INFO] Inicializando o Chrome WebDriver...
+23:36:06 [INFO] ====== WebDriver manager ======
+23:36:07 [INFO] Driver [C:\Users\iuribrandao\.wdm\drivers\chromedriver\win64\149.0.7827.55\chromedriver-win64/chromedriver.exe] found in cache by browser version
+23:36:07 [INFO] WebDriver inicializado com sucesso.
+23:36:09 [INFO] Portal ParaBank acessado.
+23:36:09 [INFO] Navegando para a página de registro do ParaBank.
+23:36:10 [INFO] Preenchendo o formulário de registro para o usuário: rpa_user_1ba88b
+23:36:11 [INFO] Usuário cadastrado com sucesso no ParaBank.
+23:36:11 [INFO] Usuário criado: rpa_user_1ba88b
+23:36:12 [INFO] Tentando realizar login com o usuário: rpa_user_1ba88b
+23:36:32 [ERROR] Falha ao realizar o login. Erro: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff643c43435+14875]
+	chromedriver!GetHandleVerifier [0x7ff643c43490+148d0]
+	chromedriver!(No symbol) [0x7ff64379778d]
+	chromedriver!(No symbol) [0x7ff6437f195d]
+	chromedriver!(No symbol) [0x7ff6437f1c5c]
+	chromedriver!(No symbol) [0x7ff643841e37]
+	chromedriver!(No symbol) [0x7ff64383e9fc]
+	chromedriver!(No symbol) [0x7ff6437e3eb0]
+	chromedriver!(No symbol) [0x7ff6437e4e23]
+	chromedriver!GetHandleVerifier [0x7ff644226c91+5f80d1]
+	chromedriver!GetHandleVerifier [0x7ff64422101b+5f245b]
+	chromedriver!GetHandleVerifier [0x7ff644246305+617745]
+	chromedriver!GetHandleVerifier [0x7ff643c603ee+3182e]
+	chromedriver!GetHandleVerifier [0x7ff643c68b0c+39f4c]
+	chromedriver!GetHandleVerifier [0x7ff643c4cb04+1df44]
+	chromedriver!GetHandleVerifier [0x7ff643c4cc94+1e0d4]
+	chromedriver!GetHandleVerifier [0x7ff643c30997+1dd7]
+	KERNEL32!BaseThreadInitThunk [0x7ffc1b95e957+17]
+	ntdll!RtlUserThreadStart [0x7ffc1c2e427c+2c]
+
+23:36:32 [INFO] Login realizado com sucesso.
+23:36:32 [INFO] Lendo planilha de pagamentos: data/pagamentos_parabank_teste_rpa.xlsx
+23:36:32 [INFO] 5 pagamento(s) carregado(s) com sucesso.
+23:36:32 [INFO] 5 pagamento(s) encontrado(s).
+23:36:32 [INFO] [1/5] Processando: North Telecom
+23:36:32 [INFO] Processando pagamento: North Telecom
+23:36:32 [INFO] Formulário de Bill Pay carregado.
+23:36:34 [INFO]   Status  : SUCESSO
+23:36:34 [INFO]   Mensagem: Bill Payment Complete | Bill Payment to North Telecom in the amount of $145.90 from account 16341 was successful.
+23:36:34 [INFO] [2/5] Processando: West Energy Services
+23:36:34 [INFO] Processando pagamento: West Energy Services
+23:36:35 [INFO] Formulário de Bill Pay carregado.
+23:36:36 [INFO]   Status  : SUCESSO
+23:36:36 [INFO]   Mensagem: Bill Payment Complete | Bill Payment to West Energy Services in the amount of $320.45 from account 16341 was successful.
+23:36:36 [INFO] [3/5] Processando: Blue Water Supply
+23:36:36 [INFO] Processando pagamento: Blue Water Supply
+23:36:37 [INFO] Formulário de Bill Pay carregado.
+23:36:38 [INFO]   Status  : SUCESSO
+23:36:38 [INFO]   Mensagem: Bill Payment Complete | Bill Payment to Blue Water Supply in the amount of $87.30 from account 16341 was successful.
+23:36:38 [INFO] [4/5] Processando: Metro Internet Group
+23:36:38 [INFO] Processando pagamento: Metro Internet Group
+23:36:39 [INFO] Formulário de Bill Pay carregado.
+23:36:40 [INFO]   Status  : SUCESSO
+23:36:40 [INFO]   Mensagem: Bill Payment Complete | Bill Payment to Metro Internet Group in the amount of $129.99 from account 16341 was successful.
+23:36:40 [INFO] [5/5] Processando: Central Office Rent
+23:36:40 [INFO] Processando pagamento: Central Office Rent
+23:36:41 [INFO] Formulário de Bill Pay carregado.
+23:36:57 [INFO]   Status  : ERRO
+23:36:57 [INFO]   Mensagem: The account numbers do not match.
+23:36:57 [INFO] Relatório gerado: output/resultado_20260610_233657.xlsx (5 registro(s)).
+23:37:00 [INFO] Automação finalizada.
